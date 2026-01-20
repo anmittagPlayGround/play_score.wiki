@@ -17,10 +17,14 @@ Willi
 ## Participants
 ## Agenda
 
----------- Template  ----------------------
+-------------------------------------------
 
 # TLC YYYY-MM-DD
-## Participants
-## Agenda
+**Participants**
+- [] Name A
+- [X] Name B
+
+**Agenda**
+
 
 -------------------------------------------
