@@ -1,6 +1,9 @@
 # TLC 2026-01-15
-## Participants
-## Agenda
+**Participants**
+Willi
+**Agenda**
+- TOP1
+
 
 --------------------------------------------
 
