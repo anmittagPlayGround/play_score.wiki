@@ -1,5 +1,5 @@
 # Meetings
 
-## [TLCM](https://github.com/anmittagPlayGround/main/wiki/TLCM2026)
+## [TLCM](https://github.com/anmittagPlayGround/main/wiki/TLCM)
 ## ARC
 ## COM
