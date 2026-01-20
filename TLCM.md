@@ -8,14 +8,23 @@ Willi
 --------------------------------------------
 
 # TLC 2026-01-08
-## Participants
-## Agenda
+**Participants**
+- [] Name A
+- [X] Name B
+
+**Agenda**
+- TOP1
 
 -------------------------------------------
 
 # TLC 2026-01-01
-## Participants
-## Agenda
+**Participants**
+- [] Name A
+- [X] Name B
+
+Name1
+**Agenda**
+- TOP1
 
 -------------------------------------------
 
@@ -25,6 +34,5 @@ Willi
 - [X] Name B
 
 **Agenda**
-
 
 -------------------------------------------
